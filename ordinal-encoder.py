@@ -10,4 +10,9 @@ some_data = pd.DataFrame(
 
 ordinal_encoding = {"low": 0, "medium": 1, "high": 2}
 
-some_data["Priority"].map(ordinal_encoding, inplace=True)
+some_data = pd.DataFrame(
+    some_data["Priority"].map(ordinal_encoding), columns=["Priority"]
+)
+
+
+print(some_data)

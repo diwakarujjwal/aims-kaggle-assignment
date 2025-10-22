@@ -21,3 +21,5 @@ some_data = pd.DataFrame(
 )
 prices_median = some_data["prices"].median(skipna=True)
 some_data["prices"].fillna(prices_median, inplace=True)
+
+print(some_data)
